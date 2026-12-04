@@ -1,0 +1,79 @@
+{
+    "commit": "b97cb6d48aa3acf4576296c04485ed6f23654689",
+    "committed_at": "2026-12-04T11:38:33Z",
+    "metrics": {
+        "compile_ctregex_instr": 28867765835,
+        "compile_hello_debug_instr": 180354524,
+        "compile_hello_release_instr": 197897087,
+        "compile_phobos_codegen_instr": 1410264946,
+        "compile_phobos_instr": 4629646921,
+        "compile_vibed_instr": 13456690970,
+        "ctregex_max_rss": 2080268,
+        "ctregex_page_faults": 518103,
+        "dmd_binary_size": 8657936,
+        "dmd_self_build_wall": 9245,
+        "hello_binary_size": 753456,
+        "hello_max_rss": 43244,
+        "hello_page_faults": 8667,
+        "phobos_max_rss": 617500,
+        "phobos_page_faults": 152428,
+        "vibed_max_rss": 1904892,
+        "vibed_page_faults": 474955
+    },
+    "push": {
+        "before": "f0daa367daec1e4f963da4a8a1578fa275a7a6bb",
+        "commits": 1
+    },
+    "runner": {
+        "host_dmd": "ldc-1.42.0",
+        "os": "ubuntu-24.04"
+    },
+    "schema_version": 3,
+    "time_trace": {
+        "ctregex": {
+            "phases": {
+                "codegen": 158935,
+                "ctfe": 2293705,
+                "dfa": 0,
+                "inline": 2847,
+                "other": 0,
+                "parse": 32715,
+                "sema1": 89171,
+                "sema2": 10241,
+                "sema3": 286312,
+                "sema_other": 27162
+            },
+            "total_us": 2901088
+        },
+        "hello": {
+            "phases": {
+                "codegen": 1521,
+                "ctfe": 0,
+                "dfa": 0,
+                "inline": 0,
+                "other": 0,
+                "parse": 18233,
+                "sema1": 7544,
+                "sema2": 0,
+                "sema3": 3796,
+                "sema_other": 11722
+            },
+            "total_us": 42816
+        },
+        "phobos": {
+            "phases": {
+                "codegen": 290712,
+                "ctfe": 7351,
+                "dfa": 0,
+                "inline": 3624,
+                "other": 0,
+                "parse": 59573,
+                "sema1": 133163,
+                "sema2": 636,
+                "sema3": 319697,
+                "sema_other": 159071
+            },
+            "total_us": 973827
+        }
+    }
+}
