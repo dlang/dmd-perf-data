@@ -1,0 +1,81 @@
+{
+    "commit": "4425e8d23bbe8891e90b24d5776126cbf1ab1918",
+    "committed_at": "2026-12-23T01:33:08Z",
+    "metrics": {
+        "compile_ctregex_instr": 28556193744,
+        "compile_hello_debug_instr": 179096300,
+        "compile_hello_release_instr": 196640256,
+        "compile_phobos_codegen_instr": 1295359741,
+        "compile_phobos_instr": 4494857117,
+        "compile_vibed_instr": 13278408074,
+        "ctregex_max_rss": 2077336,
+        "ctregex_page_faults": 517356,
+        "dmd_binary_size": 8571936,
+        "dmd_self_build_wall": 9413,
+        "hello_binary_size": 749864,
+        "hello_max_rss": 41568,
+        "hello_page_faults": 8274,
+        "phobos_lib_members": 5338,
+        "phobos_lib_size": 28518414,
+        "phobos_max_rss": 606480,
+        "phobos_page_faults": 149695,
+        "vibed_max_rss": 1896428,
+        "vibed_page_faults": 472806
+    },
+    "push": {
+        "before": "1a06c906a25e688462ea6f48b3142be57a7a8d35",
+        "commits": 1
+    },
+    "runner": {
+        "host_dmd": "ldc-1.42.0",
+        "os": "ubuntu-24.04"
+    },
+    "schema_version": 3,
+    "time_trace": {
+        "ctregex": {
+            "phases": {
+                "codegen": 152437,
+                "ctfe": 2292242,
+                "dfa": 0,
+                "inline": 3359,
+                "other": 0,
+                "parse": 32850,
+                "sema1": 85677,
+                "sema2": 10859,
+                "sema3": 291299,
+                "sema_other": 27556
+            },
+            "total_us": 2896279
+        },
+        "hello": {
+            "phases": {
+                "codegen": 1675,
+                "ctfe": 0,
+                "dfa": 0,
+                "inline": 0,
+                "other": 0,
+                "parse": 18552,
+                "sema1": 6862,
+                "sema2": 0,
+                "sema3": 3784,
+                "sema_other": 11320
+            },
+            "total_us": 42193
+        },
+        "phobos": {
+            "phases": {
+                "codegen": 273951,
+                "ctfe": 7770,
+                "dfa": 0,
+                "inline": 3447,
+                "other": 0,
+                "parse": 60582,
+                "sema1": 129845,
+                "sema2": 643,
+                "sema3": 320376,
+                "sema_other": 155257
+            },
+            "total_us": 951871
+        }
+    }
+}
