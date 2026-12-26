@@ -1,0 +1,81 @@
+{
+    "commit": "ff6afef053e19cb182dd3883aa9835d29813aba2",
+    "committed_at": "2026-12-26T13:56:28Z",
+    "metrics": {
+        "compile_ctregex_instr": 27724340963,
+        "compile_hello_debug_instr": 178562445,
+        "compile_hello_release_instr": 196473068,
+        "compile_phobos_codegen_instr": 1274612713,
+        "compile_phobos_instr": 4398669100,
+        "compile_vibed_instr": 12994271819,
+        "ctregex_max_rss": 2095728,
+        "ctregex_page_faults": 56896,
+        "dmd_binary_size": 8539168,
+        "dmd_self_build_wall": 7993,
+        "hello_binary_size": 749864,
+        "hello_max_rss": 43124,
+        "hello_page_faults": 1505,
+        "phobos_lib_members": 5338,
+        "phobos_lib_size": 28519734,
+        "phobos_max_rss": 586784,
+        "phobos_page_faults": 26194,
+        "vibed_max_rss": 1782888,
+        "vibed_page_faults": 76515
+    },
+    "push": {
+        "before": "55d1ab3117e910037c71b483cf720e551318747d",
+        "commits": 1
+    },
+    "runner": {
+        "host_dmd": "ldc-1.42.0",
+        "os": "ubuntu-24.04"
+    },
+    "schema_version": 3,
+    "time_trace": {
+        "ctregex": {
+            "phases": {
+                "codegen": 126702,
+                "ctfe": 1577537,
+                "dfa": 0,
+                "inline": 2549,
+                "other": 0,
+                "parse": 18904,
+                "sema1": 55523,
+                "sema2": 14391,
+                "sema3": 182735,
+                "sema_other": 19043
+            },
+            "total_us": 1997384
+        },
+        "hello": {
+            "phases": {
+                "codegen": 1399,
+                "ctfe": 0,
+                "dfa": 0,
+                "inline": 0,
+                "other": 0,
+                "parse": 9982,
+                "sema1": 5420,
+                "sema2": 0,
+                "sema3": 2632,
+                "sema_other": 8968
+            },
+            "total_us": 28401
+        },
+        "phobos": {
+            "phases": {
+                "codegen": 225762,
+                "ctfe": 5653,
+                "dfa": 0,
+                "inline": 2763,
+                "other": 0,
+                "parse": 31507,
+                "sema1": 76572,
+                "sema2": 1070,
+                "sema3": 189000,
+                "sema_other": 130937
+            },
+            "total_us": 663264
+        }
+    }
+}
